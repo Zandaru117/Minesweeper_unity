@@ -1,0 +1,31 @@
+# Временные и генерируемые Unity папки
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+
+# Локальные настройки пользователя (не должны быть в репозитории)
+/[Uu]ser[Ss]ettings/
+*.user
+*.userprefs
+*.suo
+
+# Файлы решений и проектов Visual Studio / Rider
+*.sln
+*.slnx
+*.csproj
+*.unityproj
+*.pidb
+*.ipch
+*.dgml
+*.winmd
+
+# Скрытые папки сред разработки и ОС
+/.vs/
+.vscode/
+.vsconfig
+.DS_Store
+Thumbs.db
